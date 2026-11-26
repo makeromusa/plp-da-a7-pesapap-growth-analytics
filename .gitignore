@@ -1,0 +1,12 @@
+# Generated SQLite databases and CSV datasets
+*.db
+users.csv
+transactions.csv
+experiment.csv
+
+# Helper build scripts and Python caches
+build_*.py
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
